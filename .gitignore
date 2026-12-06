@@ -1,0 +1,18 @@
+# Local credentials and runtime data
+jmeter/data/users.local.csv
+monitoring/.env
+.env
+.env.*
+!.env.example
+
+# Raw load-test output and logs
+*.jtl
+*.log
+results/**/raw/
+results/**/report-temp/
+jmeter.log
+
+# Python/runtime
+__pycache__/
+*.pyc
+.venv/

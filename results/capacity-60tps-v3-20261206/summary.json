@@ -1,0 +1,201 @@
+{
+  "run": {
+    "start": "2026-12-06T22:28:40+03:00",
+    "end": "2026-12-06T22:32:50+03:00",
+    "duration_seconds": 250.21,
+    "warmup_seconds": 30,
+    "cooldown_seconds": 20,
+    "jtl_files": [
+      "UC01",
+      "UC02",
+      "UC03"
+    ]
+  },
+  "main_transactions": {
+    "attempts": 13296,
+    "errors": 0,
+    "error_rate_pct": 0.0,
+    "throughput_tps": 53.1385,
+    "distribution_pct": {
+      "UC01": 49.41,
+      "UC02": 39.6,
+      "UC03": 11.0
+    },
+    "count": 13296,
+    "min_ms": 94,
+    "avg_ms": 398.16,
+    "p50_ms": 362.0,
+    "p90_ms": 824.5,
+    "p95_ms": 1028.0,
+    "p99_ms": 1255.05,
+    "max_ms": 1444,
+    "by_operation": {
+      "_UC01_Просмотр_каталога": {
+        "count": 6569,
+        "min_ms": 271,
+        "avg_ms": 439.15,
+        "p50_ms": 420.0,
+        "p90_ms": 560.0,
+        "p95_ms": 583.0,
+        "p99_ms": 629.0,
+        "max_ms": 761,
+        "code": "UC01",
+        "attempts": 6569,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_tps": 26.2535
+      },
+      "_UC02_Просмотр_карточки_товара": {
+        "count": 5265,
+        "min_ms": 94,
+        "avg_ms": 173.16,
+        "p50_ms": 168.0,
+        "p90_ms": 222.0,
+        "p95_ms": 235.0,
+        "p99_ms": 266.0,
+        "max_ms": 317,
+        "code": "UC02",
+        "attempts": 5265,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_tps": 21.042
+      },
+      "_UC03_Добавление_товара_в_корзину": {
+        "count": 1462,
+        "min_ms": 752,
+        "avg_ms": 1024.25,
+        "p50_ms": 999.5,
+        "p90_ms": 1251.0,
+        "p95_ms": 1293.95,
+        "p99_ms": 1362.95,
+        "max_ms": 1444,
+        "code": "UC03",
+        "attempts": 1462,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_tps": 5.843
+      }
+    }
+  },
+  "http_requests": {
+    "attempts": 27175,
+    "errors": 0,
+    "error_rate_pct": 0.0,
+    "throughput_rps": 108.607,
+    "by_label": {
+      "DELETE /order/api/v1/carts/{userId}": {
+        "count": 1461,
+        "min_ms": 21,
+        "avg_ms": 46.22,
+        "p50_ms": 42.0,
+        "p90_ms": 69.0,
+        "p95_ms": 75.0,
+        "p99_ms": 87.0,
+        "max_ms": 138,
+        "attempts": 1461,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 5.839
+      },
+      "GET /catalog/api/v1/categories": {
+        "count": 6569,
+        "min_ms": 88,
+        "avg_ms": 160.63,
+        "p50_ms": 155.0,
+        "p90_ms": 203.0,
+        "p95_ms": 217.0,
+        "p99_ms": 250.32,
+        "max_ms": 323,
+        "attempts": 6569,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 26.2535
+      },
+      "GET /catalog/api/v1/categories/{categoryId}/products": {
+        "count": 6572,
+        "min_ms": 160,
+        "avg_ms": 278.27,
+        "p50_ms": 259.0,
+        "p90_ms": 373.0,
+        "p95_ms": 391.0,
+        "p99_ms": 423.0,
+        "max_ms": 527,
+        "attempts": 6572,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 26.2655
+      },
+      "GET /catalog/api/v1/products/{productId}": {
+        "count": 6725,
+        "min_ms": 94,
+        "avg_ms": 171.06,
+        "p50_ms": 165.0,
+        "p90_ms": 220.0,
+        "p95_ms": 233.0,
+        "p99_ms": 263.76,
+        "max_ms": 317,
+        "attempts": 6725,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 26.877
+      },
+      "GET /order/api/v1/carts/{userId}": {
+        "count": 1463,
+        "min_ms": 110,
+        "avg_ms": 188.04,
+        "p50_ms": 180.0,
+        "p90_ms": 243.8,
+        "p95_ms": 258.9,
+        "p99_ms": 294.76,
+        "max_ms": 384,
+        "attempts": 1463,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 5.847
+      },
+      "POST /accountservice/accountrest/api/v1/login": {
+        "count": 1462,
+        "min_ms": 70,
+        "avg_ms": 102.85,
+        "p50_ms": 101.0,
+        "p90_ms": 124.0,
+        "p95_ms": 131.0,
+        "p99_ms": 147.39,
+        "max_ms": 218,
+        "attempts": 1462,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 5.843
+      },
+      "POST /accountservice/accountrest/api/v1/logout": {
+        "count": 1462,
+        "min_ms": 63,
+        "avg_ms": 97.0,
+        "p50_ms": 95.0,
+        "p90_ms": 118.0,
+        "p95_ms": 125.0,
+        "p99_ms": 137.39,
+        "max_ms": 169,
+        "attempts": 1462,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 5.843
+      },
+      "POST /order/api/v1/carts/{userId}/product/{productId}/color/{color}": {
+        "count": 1461,
+        "min_ms": 281,
+        "avg_ms": 425.58,
+        "p50_ms": 404.0,
+        "p90_ms": 545.0,
+        "p95_ms": 569.0,
+        "p99_ms": 602.0,
+        "max_ms": 645,
+        "attempts": 1461,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "throughput_rps": 5.839
+      }
+    }
+  },
+  "error_samples": []
+}

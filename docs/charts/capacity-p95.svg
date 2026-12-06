@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="90" y="32" font-family="Segoe UI, Arial" font-size="22" font-weight="600" fill="#1f2937">p95 главных транзакций</text>
+<line x1="90" y1="380.0" x2="920" y2="380.0" stroke="#e5e7eb"/>
+<text x="78" y="384.0" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">0</text>
+<line x1="90" y1="334.3" x2="920" y2="334.3" stroke="#e5e7eb"/>
+<text x="78" y="338.3" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">200</text>
+<line x1="90" y1="288.6" x2="920" y2="288.6" stroke="#e5e7eb"/>
+<text x="78" y="292.6" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">400</text>
+<line x1="90" y1="242.9" x2="920" y2="242.9" stroke="#e5e7eb"/>
+<text x="78" y="246.9" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">600</text>
+<line x1="90" y1="197.1" x2="920" y2="197.1" stroke="#e5e7eb"/>
+<text x="78" y="201.1" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">800</text>
+<line x1="90" y1="151.4" x2="920" y2="151.4" stroke="#e5e7eb"/>
+<text x="78" y="155.4" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">1000</text>
+<line x1="90" y1="105.7" x2="920" y2="105.7" stroke="#e5e7eb"/>
+<text x="78" y="109.7" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">1200</text>
+<line x1="90" y1="60.0" x2="920" y2="60.0" stroke="#e5e7eb"/>
+<text x="78" y="64.0" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">1400</text>
+<line x1="90.0" y1="60" x2="90.0" y2="380" stroke="#f3f4f6"/>
+<text x="90.0" y="404" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">0</text>
+<line x1="200.7" y1="60" x2="200.7" y2="380" stroke="#f3f4f6"/>
+<text x="200.7" y="404" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">10</text>
+<line x1="311.3" y1="60" x2="311.3" y2="380" stroke="#f3f4f6"/>
+<text x="311.3" y="404" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">20</text>
+<line x1="532.7" y1="60" x2="532.7" y2="380" stroke="#f3f4f6"/>
+<text x="532.7" y="404" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">40</text>
+<line x1="754.0" y1="60" x2="754.0" y2="380" stroke="#f3f4f6"/>
+<text x="754.0" y="404" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">60</text>
+<line x1="864.7" y1="60" x2="864.7" y2="380" stroke="#f3f4f6"/>
+<text x="864.7" y="404" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#6b7280">70</text>
+<line x1="90" y1="380" x2="920" y2="380" stroke="#374151"/>
+<line x1="90" y1="60" x2="90" y2="380" stroke="#374151"/>
+<text x="505.0" y="438" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" fill="#374151">Целевая интенсивность, TPS</text>
+<text transform="translate(22 220.0) rotate(-90)" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" fill="#374151">p95, мс</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="3" points="134.3,313.9 200.7,314.2 311.3,310.7 532.7,265.8 754.0,145.0 864.7,81.6"/>
+<circle cx="134.3" cy="313.9" r="5" fill="#dc2626"/>
+<text x="134.3" y="301.9" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#111827">289.0</text>
+<text x="134.3" y="424" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#4b5563">baseline</text>
+<circle cx="200.7" cy="314.2" r="5" fill="#dc2626"/>
+<text x="200.7" y="302.2" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#111827">288.0</text>
+<text x="200.7" y="424" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#4b5563">10 TPS</text>
+<circle cx="311.3" cy="310.7" r="5" fill="#dc2626"/>
+<text x="311.3" y="298.7" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#111827">303.0</text>
+<text x="311.3" y="424" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#4b5563">20 TPS</text>
+<circle cx="532.7" cy="265.8" r="5" fill="#dc2626"/>
+<text x="532.7" y="253.8" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#111827">499.6</text>
+<text x="532.7" y="424" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#4b5563">40 TPS</text>
+<circle cx="754.0" cy="145.0" r="5" fill="#dc2626"/>
+<text x="754.0" y="133.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#111827">1028.0</text>
+<text x="754.0" y="424" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#4b5563">60 TPS</text>
+<circle cx="864.7" cy="81.6" r="5" fill="#dc2626"/>
+<text x="864.7" y="69.6" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#111827">1305.5</text>
+<text x="864.7" y="424" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#4b5563">70 TPS</text>
+</svg>

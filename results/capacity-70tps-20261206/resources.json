@@ -1,0 +1,60 @@
+{
+  "host": {
+    "cpu_used_mean_pct": 82.12,
+    "cpu_used_max_pct": 83.02,
+    "mem_used_mean_pct": 45.29,
+    "mem_used_max_pct": 46.06,
+    "disk_used_max_pct": 0.99
+  },
+  "containers": {
+    "postgresql": {
+      "cpu_mean_pct": 436.5906873939802,
+      "cpu_max_pct": 498.0967418546366,
+      "mem_mean_mb": 108.9021875,
+      "mem_max_mb": 118.59375
+    },
+    "tomcat_6": {
+      "cpu_mean_pct": 296.2957163839192,
+      "cpu_max_pct": 338.1497573221758,
+      "mem_mean_mb": 1582.8821875,
+      "mem_max_mb": 1591.421875
+    },
+    "tomcat_account": {
+      "cpu_mean_pct": 48.38171481172559,
+      "cpu_max_pct": 68.02820168067227,
+      "mem_mean_mb": 973.23484375,
+      "mem_max_mb": 1009.96484375
+    }
+  },
+  "health": {
+    "aos_account_health": 1,
+    "aos_main_health": 1
+  },
+  "postgresql": {
+    "connections_max": 23,
+    "commit_delta": {
+      "adv_account": 14278,
+      "adv_catalog": 976154,
+      "adv_order": 28583,
+      "aos": 56
+    }
+  },
+  "generator": {
+    "samples": 49,
+    "total_cpu_pct": {
+      "mean": 90.9,
+      "p95": 97.0,
+      "max": 97.0
+    },
+    "java_cpu_pct": {
+      "mean": 2.3,
+      "p95": 4.94,
+      "max": 18.13
+    },
+    "java_memory_mb": {
+      "mean": 975.0,
+      "max": 1104.13
+    },
+    "java_processes_max": 3
+  }
+}
