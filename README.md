@@ -2,6 +2,8 @@
 
 Проект нагрузочного тестирования локально развёрнутого Advantage Online Shopping (AOS).
 
+Репозиторий: <https://github.com/MousePos/LoadFinalTask>
+
 ## Назначение
 
 Репозиторий содержит:
@@ -382,4 +384,4 @@ Select-String -Path .\**\*.md -Pattern 'eyJ|password\s*[:=]\s*[^<]'
 - [x] 90-минутный тест стабильности.
 - [x] Итоговый отчёт.
 - [ ] Административная очистка тестовых пользователей.
-- [ ] Публикация на GitHub.
+- [x] Публикация на GitHub: <https://github.com/MousePos/LoadFinalTask>.

@@ -305,6 +305,8 @@ Health-check:
 
 ## 15. Артефакты
 
+Репозиторий: <https://github.com/MousePos/LoadFinalTask>
+
 - Методика: [test-methodology.md](test-methodology.md)
 - Исследование API: [api-research.md](api-research.md)
 - Проверка окружения: [environment-check.md](environment-check.md)
