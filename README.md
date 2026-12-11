@@ -75,8 +75,6 @@ AOS расположен в WSL2:
     └── summarize_results.py
 ```
 
-Файлы `jmeter/data/users.local.csv` и `monitoring/.env` исключены из Git.
-
 ## Требования
 
 - Работающий Docker Engine в Ubuntu WSL2.
@@ -101,8 +99,6 @@ docker compose ps
 ```bash
 ./startup.sh
 ```
-
-Docker volume с PostgreSQL не удалять.
 
 ## Подготовка тестовых данных
 
@@ -155,21 +151,9 @@ python scripts\prepare_test_data.py --users 20
 
 ## Запуск JMeter
 
-JMeter в проекте не копируется. Используется установленный:
-
 ```text
 C:\apache-jmeter-5.6.3\bin\jmeter.bat
 ```
-
-Путь можно переопределить переменной окружения `JMETER_BIN`.
-
-Из-за локальной политики PowerShell скрипты запускаются так:
-
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_scenario.ps1 `
-  -Scenario UC01 -Users 1 -Duration 30 -Ramp 1 -TpmPerUser 12
-```
-
 Параметры `run_scenario.ps1`:
 
 ```text
@@ -185,8 +169,6 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_scenario.p
 -MonitorGenerator
 -Force
 ```
-
-Для ступенчатых и длительных тестов используйте `-MonitorGenerator`: в каталог прогона будет записан `generator.csv` с загрузкой CPU Windows и Java-процессов JMeter.
 
 Смешанный профиль:
 
@@ -311,7 +293,6 @@ wsl.exe -d Ubuntu -- python3 /mnt/c/Projects/OpenCodeProjects/FinalProject/scrip
 
 ## Административное удаление пользователей
 
-Пользователь с ролью `USER` не может безвозвратно удалить себя через API. Для очистки нужен администратор AOS.
 
 Переменные окружения:
 
@@ -329,25 +310,6 @@ wsl.exe -d Ubuntu -- python3 /mnt/c/Projects/OpenCodeProjects/FinalProject/scrip
 
 `--extra-id` удаляет временный аккаунт, созданный при исследовании API и не входящий в локальный пул.
 
-Секреты администратора не должны попадать в Git, логи или отчёт.
-
-## Секреты
-
-В Git не включаются:
-
-- `jmeter/data/users.local.csv`;
-- `monitoring/.env`;
-- JWT;
-- пароли;
-- `.env_private`;
-- сырые JTL и логи.
-
-Перед публикацией проверить:
-
-```powershell
-git status --ignored
-Select-String -Path .\**\*.md -Pattern 'eyJ|password\s*[:=]\s*[^<]'
-```
 
 ## Известные особенности AOS
 
